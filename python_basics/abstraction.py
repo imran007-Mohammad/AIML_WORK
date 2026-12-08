@@ -140,6 +140,7 @@ class Bank(ABC):
 
 # obj = Bank()  # TypeError
 
+
 class SBI(Bank):
 
     def interest(self):
