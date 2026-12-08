@@ -29,4 +29,4 @@ print(odd_ages)
 #syntax--->np.where(condition,array,replacement)
 adults=np.where(ages>=18, ages, 0)
 #Elements that don't match the condition are replaced bt relacement
-
+print(adults)

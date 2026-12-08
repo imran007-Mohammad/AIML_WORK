@@ -20,7 +20,7 @@ print(rng.integers(low=1,high=100,size=(3,2)))
 #seed ----> if we want to reproduce same result again and again
 rng=np.random.default_rng(seed=1)
 
-print(rng.integer(low=1,high=100,size=4))
+print(rng.integers(low=1,high=100,size=4))
 
 
 
