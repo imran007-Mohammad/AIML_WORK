@@ -1,0 +1,41 @@
+Why Seaborn?
+- provides a layer of abstraction hence simpler to use
+- Better Aesthetics
+- More Grpahs included
+- it works directly with Pandas DataFrames
+
+Seaaborn Roadmap:
+
+##Types of Functions
+
+- Figure level Functions
+- Axis Level Functions
+
+## Classification of plots
+
+1. Reational plots
+-- Scatter plots
+-- Line plots
+
+2. Distribution plots
+-- Histogram
+-- KDE plots
+-- RUG plots
+
+3. Categorical plots
+-- Bar plots
+-- Count plots
+-- box plots
+-- violin plots
+-- swam plots
+
+4. Matrix plots
+-- heat map
+-- cluster plots
+
+5. Regression plots
+
+
+6. Multiplots
+-- Jointplot
+-- Pair plots
